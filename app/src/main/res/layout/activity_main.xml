@@ -61,12 +61,22 @@
     <Button
         android:id="@+id/btnStart"
         android:text="Start Tracking"
+        android:background="@drawable/custom_button_background"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"/>
 
     <Button
         android:id="@+id/btnStop"
         android:text="Stop Tracking"
+        android:background="@drawable/custom_button_background"
+        android:layout_marginTop="12dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <Button
+        android:id="@+id/btnVoice"
+        android:text="Voice Command"
+        android:background="@drawable/custom_button_background"
         android:layout_marginTop="12dp"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"/>
